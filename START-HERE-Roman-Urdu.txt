@@ -1,0 +1,75 @@
+MINEPLAN ENGINEERING SUITE V8 - STAGE 1 - PEHLI DAFA CHALANA
+============================================================
+
+1) Zip ko pehle Extract karein (zip ke andar se run.bat na chalayein).
+2) Agar Python nahi hai: python.org se Python 3.11 ya naya install karein,
+   install ki pehli screen par "Add python.exe to PATH" par tick zaroor karein.
+3) Extracted folder mineplan_v8_1 khol kar run.bat double-click karein.
+   Pehli dafa zaroori cheezein install hongi, internet ON rakhein aur
+   kaali window band na karein. Kuch minute lag sakte hain.
+4) Agar app na chale: CHECK-ERROR.bat double-click karein, phir jo
+   placer-error-log.txt file bane wo bhej dein.
+
+NAYA INTERFACE (STAGE 1)
+-----------------------
+- Left sidebar: saaray modules 4 sections mein - Mine Planning,
+  Survey and Geology, Equipment and Processing, Economics and Reporting.
+- Upar toolbar: New, Open, Save, Undo, Redo, Export (Excel/PDF/DXF/CSV),
+  Dark/Light mode, Full-screen workspace, Help/Madad.
+- Right panel: jo module khula hai us ke parameters wahin badlein.
+- Neeche panel: results, warnings aur coordinates nazar aate hain.
+- Panels ko mouse se kheench kar chhota bara kar sakte hain.
+- Saari units metric hain (m, m3, t, ha).
+
+PROJECT DASHBOARD
+-----------------
+Sample project pehle se load hota hai. Cards par asal calculated values
+aati hain (mine area 4.00 ha, ore 216,000 t, waste 144,000 t, strip ratio
+0.67, mine life 200 din, NPV 75,759 USD). Ye values purane planning_core
+backend se calculate hoti hain, hard-coded nahi hain.
+New dabane par dashboard "No data" dikhata hai jab tak project calculate na ho.
+
+BENCH AND BERM DESIGN
+---------------------
+Sidebar se "Bench and Berm Design" kholein. Right panel mein bench height,
+face angle, berm width, benches ki tadaad, pit bottom width aur surface
+elevation daal kar "Generate Design" dabayein. Stepped cross-section ban
+jayega - crest/toe points, dimensions, elevations aur overall slope angle
+ke saath. Neeche table mein har bench ke crest/toe coordinates bhi aayenge.
+NOTE: Ye sirf geometric design hai, geotechnical stability ki tasdeeq
+nahi. Asal project se pehle geotechnical study zaroor karwayein.
+
+CAD WORKSPACE (CROSS-SECTIONS AND PROFILES)
+-------------------------------------------
+Sidebar se "Cross-Sections and Profiles" kholein.
+- Tool chunein: Point, Line, Polygon, Measure distance, Measure area.
+- 2D plan par left-click se point banta hai, snap grid right panel se set karein.
+- "Close polygon" / "Finish string" se drawing mukammal karein.
+- Undo/Redo upar toolbar mein hain.
+- Layers right panel se on/off karein (grid, drawing, pit crest, labels).
+- View badlein: 2D plan, Cross-section, 3D view.
+- Polygon bana kar "Send polygon to 3D Design" dabayein to wo pit crest
+  ban kar 3D design mein chala jayega.
+- Drawing save/load aur DXF export bhi right panel se hota hai.
+
+PURANE MODULES (KUCH KHOYA NAHI)
+--------------------------------
+Open-Pit Mine Design, Pit Optimisation, Production Scheduling, Block Model,
+NPV Graphs, Monte Carlo, Mine Closure waghera sidebar se khulte hain -
+ye purana V7 workspace hi hai, naye shell ke andar. Inputs, calculations
+aur exports pehle ki tarah kaam karte hain.
+
+PROTOTYPE MODULES
+-----------------
+Jin modules ke saath [Prototype - Stage 2/3] likha hai wo abhi nahi bane.
+Click karne par plan nazar aayega, khaali button nahi hai.
+Stage 2: Haul Road, Terrain/TIN, Contours, Cut and Fill, Stockpile.
+Stage 3: Equipment Productivity, Fleet Matching, Processing Plant, Pump.
+
+EXPORT
+------
+Upar Export menu ya sidebar "Reports and CAD Export" se: Excel workbook,
+PDF report, DXF (alag layers: CREST/TOE/FLOOR/RAMP/TOPO), CSV.
+
+App khul jaye to Dashboard aur Bench Design ka screenshot bhej dein taake
+confirm ho jaye ke aapke laptop par sab theek chal raha hai.
